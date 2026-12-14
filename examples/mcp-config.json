@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "aipixel-test": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/AipixelTest/bin/mcp.js",
+        "--dir",
+        "/absolute/path/to/runs/agent-01"
+      ]
+    }
+  }
+}

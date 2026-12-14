@@ -1,0 +1,43 @@
+{
+  "name": "aipixel-test",
+  "version": "0.1.0",
+  "description": "Blind pixel-drawing test kit for any AI agent: a dependency-free MCP server and CLI with a real 64x64 indexed canvas and text-only feedback.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "aipixel": "bin/cli.js",
+    "aipixel-mcp": "bin/mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "prompts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/engine.test.js test/cli.test.js test/mcp.test.js",
+    "mcp": "node bin/mcp.js",
+    "cli": "node bin/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "mcp",
+    "model-context-protocol",
+    "pixel-art",
+    "benchmark",
+    "blind-drawing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vaseft/AipixelTest.git"
+  },
+  "homepage": "https://github.com/vaseft/AipixelTest#readme",
+  "bugs": {
+    "url": "https://github.com/vaseft/AipixelTest/issues"
+  }
+}
